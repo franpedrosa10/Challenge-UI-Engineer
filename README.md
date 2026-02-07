@@ -131,5 +131,8 @@ npm run preview
 5. Validaciones clinicas mas estrictas por tipo de estudio.
 6. Tests E2E de flujos criticos.
 
+## Live hosted demo
+https://challenge-ui-engineer.vercel.app/
+
 ## Autor
 Francisco Pedrosa
